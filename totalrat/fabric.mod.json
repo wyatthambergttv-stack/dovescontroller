@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "id": "totalrat",
+  "name": "Total Rat",
+  "version": "1.0.0",
+  "description": "Total Rat virus mod",
+  "authors": ["operator"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "minecraft",
+  "depends": ["fabricloader"],
+  "entrypoints": {},
+  "jars": []
+}
